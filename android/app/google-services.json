@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "72119173542",
+    "project_id": "teesan-delivery",
+    "storage_bucket": "teesan-delivery.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:72119173542:android:1e8039dc162b6441d68f67",
+        "android_client_info": {
+          "package_name": "com.example.teesan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBTaJ_Kg3PsLuTdq17XJYAadCJrw4JbmSo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
